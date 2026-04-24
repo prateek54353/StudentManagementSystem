@@ -1,0 +1,50 @@
+@model StudentManagementSystem.Models.Student
+
+@{
+    ViewData["Title"] = "Student Details";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0">
+                    <i class="bi bi-person-fill"></i> Student Details
+                </h4>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.StudentId)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.StudentId)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.FullName)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.FullName)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Email)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Email)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Department)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Department)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.PhoneNumber)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.PhoneNumber)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.Address)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.Address)</dd>
+                    
+                    <dt class="col-sm-4">@Html.DisplayNameFor(model => model.DateOfBirth)</dt>
+                    <dd class="col-sm-8">@Html.DisplayFor(model => model.DateOfBirth)</dd>
+                </dl>
+                
+                <div class="d-flex gap-2 mt-4">
+                    <a asp-action="Edit" asp-route-id="@Model.StudentId" class="btn btn-warning">
+                        <i class="bi bi-pencil"></i> Edit
+                    </a>
+                    <a asp-action="Index" class="btn btn-secondary">
+                        <i class="bi bi-arrow-left"></i> Back to List
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

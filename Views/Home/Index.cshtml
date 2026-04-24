@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Home Dashboard";
+}
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h3 class="card-title mb-0">
+                    <i class="bi bi-house-door-fill"></i> Welcome to Student Management System
+                </h3>
+            </div>
+            <div class="card-body">
+                <p class="lead">A simple and clean application to manage student records.</p>
+                <hr>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card text-center mb-3">
+                            <div class="card-body">
+                                <i class="bi bi-people-fill" style="font-size: 3rem; color: #0d6efd;"></i>
+                                <h4 class="card-title mt-3">Total Students</h4>
+                                <h2 class="display-4 text-primary">@ViewBag.TotalStudents</h2>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-center mb-3">
+                            <div class="card-body">
+                                <i class="bi bi-plus-circle-fill" style="font-size: 3rem; color: #198754;"></i>
+                                <h4 class="card-title mt-3">Add Student</h4>
+                                <p class="card-text">Register a new student</p>
+                                <a href="/Student/Create" class="btn btn-success">Add Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card text-center mb-3">
+                            <div class="card-body">
+                                <i class="bi bi-list-ul" style="font-size: 3rem; color: #fd7e14;"></i>
+                                <h4 class="card-title mt-3">View Students</h4>
+                                <p class="card-text">Browse all students</p>
+                                <a href="/Student" class="btn btn-warning">View All</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h5 class="card-title mb-0">
+                    <i class="bi bi-info-circle-fill"></i> Quick Actions
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex gap-3">
+                    <a href="/Student" class="btn btn-outline-primary">
+                        <i class="bi bi-people"></i> View All Students
+                    </a>
+                    <a href="/Student/Create" class="btn btn-outline-success">
+                        <i class="bi bi-plus-circle"></i> Add New Student
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
